@@ -1,0 +1,4 @@
+header { background: #333a85; color: #eee; padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; }
+header a { color: #eee; margin-left: 12px; }
+.router-outlet { padding: 16px; min-height: 70vh; }
+footer { background: #008040; color: white; padding: 8px 12px; }

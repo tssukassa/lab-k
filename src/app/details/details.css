@@ -1,0 +1,23 @@
+.person {
+  border: 1px solid black;
+  padding: 10px 25px;
+  width: 350px;
+  margin-top: 16px;
+}
+dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+dd {
+  margin: 0;
+}
+.address {
+  background: #eee;
+  padding: 4px 0;
+}
+.alert {
+  color: darkred;
+  border: 1px solid darkred;
+  padding: 10px;
+  margin-top: 16px;
+}
